@@ -1,6 +1,6 @@
-# LETS Forecast: Learning Embedology for Timeseries Forecasting
+# LETS Forecast: Learning Embedology for Timeseries Forecasting (ICML 2025)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://abrarmajeedi.github.io/deep_edm/)
-[![arXiv](https://img.shields.io/badge/arXiv-2312.04364-b31b1b.svg)](https://arxiv.org/abs/2506.06454)
+[![Static Badge](https://img.shields.io/badge/ICML-Paper-Paper)](https://openreview.net/forum?id=LLk1qYQatJ)
 
 <span style="color:#e63946"><strong>Published at International Conference on Machine Learning (ICML) 2025!</strong></span>
 
