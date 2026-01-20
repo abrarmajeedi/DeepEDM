@@ -2,9 +2,11 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://abrarmajeedi.github.io/deep_edm/)
 [![Static Badge](https://img.shields.io/badge/ICML-Paper-Paper)](https://openreview.net/forum?id=LLk1qYQatJ)
 
+
+
 <span style="color:#e63946"><strong>Published at International Conference on Machine Learning (ICML) 2025!</strong></span>
 
-
+### Check out our new Medium post on DeepEDM!    [![Medium](https://img.shields.io/badge/Medium-%23000000.svg?logo=medium&logoColor=white)](https://namburisrinath.medium.com/lets-forecast-learning-embedology-for-time-series-forecasting-6036891d05ae)
 
 ## Abstract
 Real-world time series are often governed by complex nonlinear dynamics. Understanding these underlying dynamics is crucial for precise future prediction. While deep learning has achieved major success in time series forecasting, many existing approaches do not explicitly model the dynamics. To bridge this gap, we introduce DeepEDM, a framework that integrates nonlinear dynamical systems modeling with deep neural networks. Inspired by empirical dynamic modeling (EDM) and rooted in Takens' theorem, DeepEDM presents a novel deep model that learns a latent space from time-delayed embeddings, and employs kernel regression to approximate the underlying dynamics, while leveraging efficient implementation of softmax attention and allowing for accurate prediction of future time steps. To evaluate our method, we conduct comprehensive experiments on synthetic data of nonlinear dynamical systems as well as real-world time series across domains. Our results show that DeepEDM is robust to input noise, and outperforms state-of-the-art methods in forecasting accuracy.
