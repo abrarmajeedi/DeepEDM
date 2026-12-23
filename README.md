@@ -126,13 +126,21 @@ To customize experiment parameters, modify the command-line arguments in the cor
 ## Citation
 If you find our work useful, please cite us as:
 ```
-@inproceedings{majeedi2025lets,
-	title={{LETS} Forecast: Learning Embedology for Time Series Forecasting},
-	author={Abrar Majeedi and Viswanatha Reddy Gajjala and Satya Sai Srinath Namburi GNVV and Nada Magdi Elkordi and Yin Li},
-	booktitle={Forty-second International Conference on Machine Learning},
-	year={2025},
-	url={https://openreview.net/forum?id=LLk1qYQatJ}
+@InProceedings{pmlr-v267-majeedi25a,
+  title = 	 {{LETS} Forecast: Learning Embedology for Time Series Forecasting},
+  author =       {Majeedi, Abrar and Gajjala, Viswanatha Reddy and Namburi Gnvv, Satya Sai Srinath and Elkordi, Nada Magdi and Li, Yin},
+  booktitle = 	 {Proceedings of the 42nd International Conference on Machine Learning},
+  pages = 	 {42668--42690},
+  year = 	 {2025},
+  editor = 	 {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien, Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri and Zhu, Jerry},
+  volume = 	 {267},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {13--19 Jul},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v267/main/assets/majeedi25a/majeedi25a.pdf},
+  url = 	 {https://proceedings.mlr.press/v267/majeedi25a.html}
 }
+
 ```
 ## Acknowledgement
 
